@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+
+body{
+    margin:0;
+}
+
+.card{
+    background:white;
+}
+
+/* เพิ่มตรงนี้ */
+
+.spaceship{
+
+position:fixed;
+
+font-size:80px;
+
+top:30%;
+
+left:-100px;
+
+animation: fly 12s linear infinite;
+
+}
+
+@keyframes fly{
+
+0%{
+left:-100px;
+}
+
+100%{
+left:110%;
+}
+
+}
+
+</style>
+<style>
+
+body{
+    margin:0;
+}
+
+.card{
+    background:white;
+}
+
+/* เพิ่มตรงนี้ */
+
+.spaceship{
+
+position:fixed;
+
+font-size:80px;
+
+top:30%;
+
+left:-100px;
+
+animation: fly 12s linear infinite;
+
+}
+
+@keyframes fly{
+
+0%{
+left:-100px;
+}
+
+100%{
+left:110%;
+}
+
+}
+
+</style>
+<body>
+   <!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IE Academy - Industrial Engineering Learning Center</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Segoe UI,Arial,sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+nav{
+    background:#00509e;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#003366;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+table,th,td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#003366;
+    color:white;
+}
+
+th,td{
+    padding:10px;
+}
+
+.highlight{
+    background:#fff3cd;
+    padding:15px;
+    border-left:5px solid orange;
+    margin-top:10px;
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🏭 IE Academy</h1>
+<p>Industrial Engineering Learning Center</p>
+<p>เรียนรู้ Time Study, OEE, Lean, Kaizen, Line Balance และการเพิ่มผลผลิต</p>
+</header>
+
+<nav>
+<a href="#productivity">Productivity</a>
+<a href="#timestudy">Time Study</a>
+<a href="#takt">Takt Time</a>
+<a href="#linebalance">Line Balance</a>
+<a href="#oee">OEE</a>
+<a href="#lean">Lean</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<section>
+
+<div class="card" id="productivity">
+<h2>1. Productivity</h2>
+
+<p><b>สูตร:</b></p>
+
+<p>Productivity = Output ÷ Input</p>
+
+<p>ตัวอย่าง</p>
+
+<ul>
+<li>ผลิตได้ 1,000 ชิ้น</li>
+<li>ใช้แรงงาน 10 คน</li>
+</ul>
+
+<p><b>Productivity = 100 ชิ้น/คน</b></p>
+
+</div>
+
+<div class="card" id="timestudy">
+
+<h2>2. Time Study</h2>
+
+<table>
+
+<tr>
+<th>รอบ</th>
+<th>เวลา (วินาที)</th>
+</tr>
+
+<tr><td>1</td><td>58</td></tr>
+<tr><td>2</td><td>60</td></tr>
+<tr><td>3</td><td>62</td></tr>
+<tr><td>4</td><td>59</td></tr>
+<tr><td>5</td><td>61</td></tr>
+
+</table>
+
+<p>Average Time = 60 วินาที</p>
+
+<p>Normal Time = Observed Time × Rating</p>
+
+<p>Standard Time = Normal Time ÷ (1-Allowance)</p>
+
+</div>
+
+<div class="card" id="takt">
+
+<h2>3. Takt Time</h2>
+
+<p>Takt Time = Available Time ÷ Demand</p>
+
+<p>ตัวอย่าง</p>
+
+<ul>
+<li>Available Time = 28,800 sec/day</li>
+<li>Demand = 400 pcs/day</li>
+</ul>
+
+<p><b>TT = 72 sec/pcs</b></p>
+
+<div class="highlight">
+
+ถ้า CT > TT
+
+→ ผลิตไม่ทันลูกค้า
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>4. Cycle Time</h2>
+
+<p>Cycle Time คือเวลาจริงที่ใช้ผลิตสินค้า 1 ชิ้น</p>
+
+<table>
+
+<tr>
+<th>Process</th>
+<th>CT</th>
+</tr>
+
+<tr>
+<td>Cutting</td>
+<td>40 sec</td>
+</tr>
+
+<tr>
+<td>Assembly</td>
+<td>70 sec</td>
+</tr>
+
+<tr>
+<td>Packing</td>
+<td>30 sec</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="card" id="linebalance">
+
+<h2>5. Line Balance</h2>
+
+<table>
+
+<tr>
+<th>Station</th>
+<th>CT</th>
+</tr>
+
+<tr>
+<td>A</td>
+<td>40</td>
+</tr>
+
+<tr>
+<td>B</td>
+<td>100</td>
+</tr>
+
+<tr>
+<td>C</td>
+<td>50</td>
+</tr>
+
+</table>
+
+<div class="highlight">
+
+Bottleneck = Station B
+
+เนื่องจากใช้เวลานานที่สุด
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>6. Capacity Planning</h2>
+
+<p>Capacity = Available Time ÷ Cycle Time</p>
+
+<p>28800 ÷ 60</p>
+
+<p><b>= 480 pcs/day</b></p>
+
+</div>
+
+<div class="card" id="oee">
+
+<h2>7. OEE</h2>
+
+<p>OEE = Availability × Performance × Quality</p>
+
+<table>
+
+<tr>
+<th>Factor</th>
+<th>Value</th>
+</tr>
+
+<tr>
+<td>Availability</td>
+<td>90%</td>
+</tr>
+
+<tr>
+<td>Performance</td>
+<td>95%</td>
+</tr>
+
+<tr>
+<td>Quality</td>
+<td>98%</td>
+</tr>
+
+</table>
+
+<p><b>OEE = 83.79%</b></p>
+
+</div>
+
+<div class="card" id="lean">
+
+<h2>8. Lean Manufacturing</h2>
+
+<h3>8 Wastes (DOWNTIME)</h3>
+
+<ul>
+<li>Defect</li>
+<li>Overproduction</li>
+<li>Waiting</li>
+<li>Non-utilized Talent</li>
+<li>Transportation</li>
+<li>Inventory</li>
+<li>Motion</li>
+<li>Extra Processing</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>9. ECRS</h2>
+
+<table>
+
+<tr>
+<th>ตัวอักษร</th>
+<th>ความหมาย</th>
+</tr>
+
+<tr><td>E</td><td>Eliminate</td></tr>
+<tr><td>C</td><td>Combine</td></tr>
+<tr><td>R</td><td>Rearrange</td></tr>
+<tr><td>S</td><td>Simplify</td></tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>10. Problem Solving</h2>
+
+<ul>
+<li>5 Why Analysis</li>
+<li>Fishbone Diagram</li>
+<li>Pareto Chart</li>
+<li>PDCA</li>
+<li>Kaizen</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>11. สูตรสำคัญของ IE</h2>
+
+<ul>
+<li>Productivity = Output ÷ Input</li>
+<li>Takt Time = Available Time ÷ Demand</li>
+<li>Capacity = Available Time ÷ CT</li>
+<li>UPH = 3600 ÷ CT</li>
+<li>OEE = A × P × Q</li>
+<li>Manpower = Total Work Content ÷ TT</li>
+</ul>
+
+</div>
+
+<div class="card" id="quiz">
+
+<h2>12. Quiz</h2>
+
+<ol>
+
+<li>TT = ? เมื่อ Available Time = 28800 sec และ Demand = 600 pcs</li>
+
+<li>CT = 80 sec และ Available Time = 28800 sec จะผลิตได้กี่ชิ้น?</li>
+
+<li>15 HP เท่ากับกี่ kW?</li>
+
+<li>OEE = ? เมื่อ A=90%, P=95%, Q=98%</li>
+
+</ol>
+
+</div>
+
+</section>
+
+<footer>
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>🏭 IE FUTURE ACADEMY</h1>
+
+<h2>Industrial Engineering 4.0</h2>
+
+<p>
+Time Study • Lean • OEE • AI • Smart Factory
+</p>
+
+<a href="#productivity" class="btn">
+เริ่มเรียนรู้
+</a>
+
+</div>
+
+<div class="floating-icons">
+
+<div class="circle c1">⚙️</div>
+<div class="circle c2">📊</div>
+<div class="circle c3">🤖</div>
+<div class="circle c4">🏭</div>
+
+</div>
+
+</header>
+
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>
